@@ -4,7 +4,7 @@
 
   <h3>Won-Doo Seo (서원두)</h3>
 
-  <p><strong>Medical AI Researcher</strong> @ SEERS AI Lab</p>
+  <p><strong>Medical AI Researcher</strong> @ SEERS</p>
 
 </div>
 
