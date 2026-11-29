@@ -1,14 +1,20 @@
-<img align="left" hspace="20" src="https://user-images.githubusercontent.com/62936579/155848063-dc625586-236e-4f50-a564-1d5d30fe59c2.gif" alt="Jerry waving hello" width="165" />
+<div align="center">
 
-### Won-Doo Seo (서원두)
+  ![JerryThankYou](https://user-images.githubusercontent.com/62936579/155848063-dc625586-236e-4f50-a564-1d5d30fe59c2.gif)
 
-**Medical AI Researcher** @ SEERS AI Lab
+  <p><big><big><strong>Won-Doo Seo (서원두)</strong></big></big></p>
 
-<a href="https://wondooseo.github.io/"><img src="https://img.shields.io/badge/Homepage-wondooseo.github.io-2563eb?style=flat-square&logo=googlechrome&logoColor=white" height="20" alt="Personal Homepage" /></a>
+  <p><big><strong>Medical AI Researcher</strong> @ SEERS AI Lab</big></p>
 
-<a href="https://www.linkedin.com/in/wondooseo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="20" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=WEnrQOYAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" height="20" alt="Google Scholar" /></a>&nbsp;&nbsp;<a href="https://orcid.org/0000-0001-8944-4262"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" height="20" alt="ORCID" /></a>&nbsp;&nbsp;<a href="mailto:sentryradar@naver.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=minutemailer&logoColor=white" height="20" alt="Email" /></a>
+  <p>
+    <a href="https://wondooseo.github.io/"><img src="https://img.shields.io/badge/Homepage-wondooseo.github.io-2563eb?style=flat-square&logo=googlechrome&logoColor=white" height="40" alt="Personal Homepage" /></a>
+  </p>
 
-<br clear="left" />
+  <p>
+    <a href="https://www.linkedin.com/in/wondooseo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=WEnrQOYAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" height="40" alt="Google Scholar" /></a>&nbsp;&nbsp;&nbsp;<a href="https://orcid.org/0000-0001-8944-4262"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" height="40" alt="ORCID" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:sentryradar@naver.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=minutemailer&logoColor=white" height="40" alt="Email" /></a>
+  </p>
+
+</div>
 
 ---
 
